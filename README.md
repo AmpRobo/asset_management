@@ -1,6 +1,21 @@
 # asset_management
 Equipment Asset Management
 
+## 财产清单 (2026.12.2)
+
+| 序号 | 设备名称 | 品牌 | 型号 / 配置 | 数量 |
+|------|----------|------|-------------|------|
+| 1 | 微型主机 | LattePanda | Sigma | 2 |
+| 2 | 微型主机 |  Minisforum | NAB9S | 3 ||
+| 3 | 台式主机 | | Ultra 9 285K / 96GB / SN850X 2TB | 1 |
+| 4 | 舵机 |  Dynamixel | XM430-W350 + 串口模块 | 1 |
+| 5 | 边缘计算模块 | Jetson | Orin NX | 1 |
+| 6 | 单板计算机 | Radxa | ZERO 3E | 2 |
+| 7 | 双目摄像头模组 | Intel RealSense | D401 + D4 V4 | 1 |
+| 8 |双目深度相机  | Intel RealSense | 	D435if |         2             |
+| 9 | MCU开发板 | Seeed Studio | XIAO RP2350 | 6 |
+| 10 | 显示器 |  |  |                      4 |
+
 ## 字段说明
 
 - **资产编号**：唯一标识，格式 `AMP-YYYYMMDD-NN`，日期为购入日期，`NN` 为当天购入的序号（从 01 开始）。
