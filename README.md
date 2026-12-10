@@ -14,7 +14,8 @@ Equipment Asset Management
 | 7 | 双目摄像头模组 | Intel RealSense | D401 + D4 V4 | 1 |
 | 8 |双目深度相机  | Intel RealSense | 	D435if |         2             |
 | 9 | MCU开发板 | Seeed Studio | XIAO RP2350 | 6 |
-| 10 | 显示器 |  |  |                      4 |
+| 10 | 显示器 | SANGUANG| S27J3|                      3 |
+| 11 | 显示器 | SAMSUNG| LS27B61x|                      1 |
 
 ## 字段说明
 
